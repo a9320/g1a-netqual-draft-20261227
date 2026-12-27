@@ -1,0 +1,6 @@
+A-3 ZIP 解压独立校验记录 · 2026-12-27
+zip: G1-A-终验归档-20261227.zip  bytes=193106  sha256=1ee827e13adbb04ba7200bdfce4efede254542cb536e3bc5534b8fb0a1a6454e
+manifest entries=106  extracted_total_files=108
+verify: ok=106  bad=0  missing=0  mismatches=[]
+extra_content_files_not_in_manifest=[]
+result=PASS_106_106
