@@ -1,0 +1,11 @@
+timestamp: 2026-12-27T21:02:25.845490+08:00
+settings EnableDockerAI=True CustomWslDistroDir='F:\\Docker\\DockerDesktopWSL'
+process_names=['Docker Desktop.exe', 'com.docker.backend.exe', 'com.docker.build.exe', 'docker-sandbox.exe', 'vmmemWSL', 'wsl.exe', 'wslhost.exe', 'wslrelay.exe', 'wslservice.exe']
+docker-pull temp dir absent
+inference_log_tail: ry | [2026-12-27T12:05:11.106428500Z][inference] Extracting image | [2026-12-27T12:38:37.677721000Z][inference] successfully updated llama.cpp binary | [2026-12-27T12:38:37.962960900Z][inference] Running: llama.cpp latest-cpu (sha256:d29b95b2e3dd19dde850137abeb98b4919f7cbf5a03ce8f191fd07b2f6d4f8fa) ac4cdde | [2026-12-27T12:38:37.965148600Z][inference.model-manager] Listing available models | [2026-12-27T12:38:37.965148600Z][inference.model-manager] Listing available models | [2026-12-27T12:38:37.966217700Z][inference.model-manager] successfully listed models | [2026-12-27T12:38:37.966217700Z][inference.model-manager] successfully listed models | [2026-12-27T12:38:38.127244900Z][inference] installed llama-server | [2026-12-27T12:38:38.127244900Z][inference][W] Backend installation failed for: not implemented
+docker_images_count=0
+docker_system_df: TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE | Images          0         0         0B        0B | Containers      0         0         0B        0B | Local Volumes   0         0         0B        0B | Build Cache     0         0         0B        0B | 
+
+followup: inference.log at 20:38:37 (12:38:37Z) says 'successfully updated llama.cpp binary' / 'installed llama-server' / 'Running: llama.cpp latest-cpu (sha256:d29b95b2...ac4cdde)' then '[W] Backend installation failed for: not implemented'; docker-pull temp dir now ABSENT; docker images still 0.
+followup2: C:/Users/Lenovo/.docker/bin/inference installed 25 files / 115,499,015 bytes at 20:38:37 (on C drive); drives now: C free=68416684032 E free=129832812544 F free=129237610496 at 2026-12-27T21:02:41.440680+08:00
+note: baseline C free was 68,607,660,032 (20:05); the ~115MB install at 20:38 happened AFTER the 20:20 measurement and AFTER G1-A stop; observed delta now must be re-baselined (E-5 OPEN).
